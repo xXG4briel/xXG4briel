@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>GitHub header</title>
+<!-- Source of assets/header.png. Render (1280x520 at 2x, transparent corners):
+google-chrome --headless --hide-scrollbars --force-device-scale-factor=2 --default-background-color=00000000 \
+  --window-size=1280,720 --screenshot=assets/header.png "file://$PWD/header.html"
+convert assets/header.png -crop 2560x1040+0+0 +repage assets/header.png
+(the window is taller on purpose: headless Chrome cuts the bottom of the viewport) -->
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { background: transparent; }
+  .banner {
+    position: relative; width: 1280px; height: 520px; overflow: hidden; border-radius: 20px;
+    font-family: Lato, sans-serif; color: #fafafa; text-align: center; padding-top: 62px;
+    background: radial-gradient(ellipse 640px 260px at 50% 50%,
+      #4169e1 0%, #3a5eca 14%, #2e4ba1 30%, #1f336e 48%, #111c3d 66%, #070b19 82%, #000 100%) #000;
+  }
+  .banner::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle, rgb(255 255 255 / .13) 1.1px, transparent 1.6px) 0 0 / 40px 40px;
+  }
+  .banner > * { position: relative; }
+  h1 { font-size: 84px; font-weight: 700; line-height: 1; letter-spacing: -1.5px; }
+  p { margin-top: 20px; font-size: 32px; color: #e4e4e7; }
+  .flow { display: flex; align-items: center; justify-content: center; margin-top: 56px; }
+  .card {
+    width: 312px; border: 1.5px solid #27272a; border-radius: 14px; background: #0c0c0e;
+    text-align: left; box-shadow: 4px 9px 0 rgb(0 0 0 / .35);
+  }
+  .card b { display: block; padding: 20px 26px 16px; font-size: 29px; font-weight: 600; border-bottom: 1.5px solid #27272a; }
+  .card code { display: block; padding: 17px 26px 20px; font: 20px/1.6 "DejaVu Sans Mono", monospace; color: #a1a1aa; white-space: pre; }
+  .link { width: 72px; border-top: 2px dashed rgb(255 255 255 / .5); }
+</style>
+<div class="banner">
+  <h1>Gabriel Nicodemus</h1>
+  <p>Senior Software Engineer</p>
+  <div class="flow">
+    <div class="card"><b>Services</b><code>C#/.NET
+Node.js + NestJS</code></div>
+    <div class="link"></div>
+    <div class="card"><b>Messaging</b><code>RabbitMQ
+AWS SQS / SNS</code></div>
+    <div class="link"></div>
+    <div class="card"><b>Data</b><code>PostgreSQL
+Redis</code></div>
+  </div>
+</div>
+</html>
