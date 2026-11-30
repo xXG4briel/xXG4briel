@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.png" alt="Gabriel Nicodemus, Senior Software Engineer. Services in C#/.NET and Node.js, messaging with RabbitMQ and AWS SQS/SNS, data in PostgreSQL and Redis." width="100%"></p>
+<p align="center"><img src="assets/header.png" alt="Gabriel Nicodemus, Senior Software Engineer. Services in C#/.NET and Node.js, messaging with RabbitMQ and AWS SQS/SNS, data in PostgreSQL, MongoDB and Redis." width="100%"></p>
 
 <p align="center">
   <em>Senior Software Engineer · Fintech · 📍 São Paulo, Brazil · 🌎 Remote worldwide</em>

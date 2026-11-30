@@ -14,11 +14,14 @@ convert assets/header.png -crop 2560x1040+0+0 +repage assets/header.png
     position: relative; width: 1280px; height: 520px; overflow: hidden; border-radius: 20px;
     font-family: Lato, sans-serif; color: #fafafa; text-align: center; padding-top: 62px;
     background: radial-gradient(ellipse 640px 260px at 50% 50%,
-      #4169e1 0%, #3a5eca 14%, #2e4ba1 30%, #1f336e 48%, #111c3d 66%, #070b19 82%, #000 100%) #000;
+      rgb(10 86 176 / .7) 0%, rgb(10 86 176 / .63) 14%, rgb(10 86 176 / .5) 30%, rgb(10 86 176 / .335) 48%,
+      rgb(10 86 176 / .185) 66%, rgb(10 86 176 / .07) 82%, rgb(10 86 176 / 0) 100%) #000;
   }
   .banner::before {
     content: ""; position: absolute; inset: 0;
-    background: radial-gradient(circle, rgb(255 255 255 / .13) 1.1px, transparent 1.6px) 0 0 / 40px 40px;
+    background:
+      linear-gradient(to right, rgb(255 255 255 / .12) 1px, transparent 1px) -1px -1px / 40px 40px,
+      linear-gradient(to bottom, rgb(255 255 255 / .12) 1px, transparent 1px) -1px -1px / 40px 40px;
   }
   .banner > * { position: relative; }
   h1 { font-size: 84px; font-weight: 700; line-height: 1; letter-spacing: -1.5px; }
@@ -43,7 +46,7 @@ Node.js + NestJS</code></div>
 AWS SQS / SNS</code></div>
     <div class="link"></div>
     <div class="card"><b>Data</b><code>PostgreSQL
-Redis</code></div>
+MongoDB + Redis</code></div>
   </div>
 </div>
 </html>
